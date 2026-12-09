@@ -1,5 +1,7 @@
 # Asadvidéo IA : ma première vraie vidéo
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Asadeu/asadvideo-ia/blob/main/premiere_video.ipynb)
+
 Génère un clip vidéo de 5 secondes à partir d'une description texte, grâce au modèle **LTX-Video** (Lightricks) exécuté sur un GPU **Modal**.
 
 ## Contenu
